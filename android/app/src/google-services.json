@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "336930038901",
+    "project_id": "figma-quiz-8a142",
+    "storage_bucket": "figma-quiz-8a142.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:336930038901:android:64de8c376cc50621ca443c",
+        "android_client_info": {
+          "package_name": "com.example.figmaquiz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDb96NJlMHu-aIovl8u7SXg64GI4Cn1iD0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
